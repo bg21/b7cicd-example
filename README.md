@@ -4,6 +4,8 @@ API REST de tarefas em **Express + TypeScript** usada como projeto base do curso
 
 ---
 
+
+
 ## Rodando localmente
 
 ```bash
